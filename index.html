@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>World Countries Data Visualization</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1> World Countries Data Visualization</h1>
+    <p>Explore, search, sort, and visualize countries by population and language.</p>
+  </header>
+
+  <main>
+    <section class="search-section">
+      <input 
+        type="text" 
+        id="search" 
+        placeholder="Search a country..." 
+        aria-label="Search country by name"
+      />
+      <ul id="suggestions-list" class="suggestions-list"></ul>
+    </section>
+
+    <section class="controls">
+      <div class="sort-buttons">
+        <button id="sort-name"> Name</button>
+        <button id="sort-capital"> Capital</button>
+        <button id="sort-population">Population</button>
+      </div>
+
+      <div class="dropdown">
+        <button id="graph-dropdown-btn">📊 Graph ▼</button>
+        <div id="graph-options" class="dropdown-content">
+          <button id="graph-population">Top 10 by Population</button>
+          <button id="graph-languages">Top 10 by Languages</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="graph-container" class="graph-section"></section>
+
+    <p id="count" class="country-count">Total Countries: 0</p>
+
+    <section id="countries-container" class="countries-grid"></section>
+  </main>
+
+  <footer>
+    <p>Developed by Kritika 💻 | Data Source: <a href="https://restcountries.com" target="_blank">REST Countries API</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

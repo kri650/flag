@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Create an Account</title>
+  <link rel="stylesheet" href="shopkeeper.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="left-panel">
+      <div class="overlay">
+        <h2 class="animate-text">
+          <span class="word">Capturing</span>
+          <span class="word">Moments,</span>
+          <span class="word">Creating</span>
+          <span class="word">Memories</span>
+        </h2>
+      </div>
+    </div>
+
+    <div class="right-panel">
+      <form id="registerForm">
+        <h1>Create an account</h1>
+        <p>Already have an account? <a href="#">Log in</a></p>
+
+        <div class="name-row">
+          <input type="text" id="first-name" placeholder="First name" required />
+          <input type="text" id="last-name" placeholder="Last name" required />
+        </div>
+
+        <input type="email" id="email" placeholder="Email" required />
+
+        <div class="password-wrapper">
+          <input type="password" id="password" placeholder="Enter your password" required />
+          <span id="togglePassword">👁️</span>
+        </div>
+
+        <label class="checkbox-label">
+          <input type="checkbox" id="terms" required />
+          I agree to the <a href="#">Terms & Conditions</a>
+        </label>
+
+        <button type="submit" class="create-btn">Create account</button>
+
+        <div class="divider">or register with</div>
+
+        <div class="social-buttons">
+          <button class="google">Google</button>
+          <button class="apple">Apple</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="shopkeeper.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Shopkeeper Dashboard</title>
+  <link rel="stylesheet" href="dashboard.css" />
+</head>
+<body>
+  <div class="dashboard">
+    <!-- SIDEBAR NAV -->
+    <aside class="sidebar">
+      <h2 class="logo">E-Queen</h2>
+      <nav>
+        <ul>
+          <li data-route="dashboard"> Dashboard</li>
+          <li data-route="products">Products</li>
+          <li data-route="add-product">Add Product</li>
+          <li data-route="settings">Settings</li>
+        </ul>
+      </nav>
+    </aside>
+<a href="#" class="nav-link active" data-page="dashboard"><i class="fas fa-chart-line"></i> Dashboard</a>
+<a href="#" class="nav-link" data-page="products"><i class="fas fa-box"></i> Products</a>
+<a href="#" class="nav-link" data-page="add-product"><i class="fas fa-plus-circle"></i> Add Product</a>
+
+    <!-- MAIN CONTENT -->
+    <div class="main-area">
+      <header class="topbar">
+        <h3>Welcome, Boss Lady </h3>
+      </header>
+      <main id="main-content">
+        <!-- Dynamic content will load here -->
+      </main>
+    </div>
+  </div>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>
